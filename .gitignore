@@ -19,7 +19,8 @@ logs/
 *.log
 
 #model Files
-models/*.pth
+models/*
+!models/efficientnet_b0.pth
 
 #Dataset
 data/raw
