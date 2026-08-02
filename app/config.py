@@ -6,9 +6,11 @@ load_dotenv()
 
 MODEL_PATH = os.getenv("MODEL_PATH")
 
-DEVICE = os.getenv("DEVICE")
+
 
 API_TITLE = os.getenv("API_TITLE")
 
 API_VERSION = os.getenv("API_VERSION")
-API_DESC = os.getenv("API_DESC")
+MODEL_PATH = "models/efficientnet_b0.pth"
+API_TITLE="Skin Disease Detection API"
+API_DESC="API for Skin Disease Classification using EfficientNet-B0"

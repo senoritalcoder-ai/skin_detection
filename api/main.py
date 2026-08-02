@@ -1,6 +1,7 @@
 from fastapi import FastAPI, UploadFile, File, HTTPException
 from PIL import Image
 import io
+from prometheus_fastapi_instrumentator import Instrumentator
 from app.services.prediction_service import predict
 from utils.logger import logger
 from app.config import API_TITLE,API_VERSION,API_DESC
@@ -19,6 +20,8 @@ app = FastAPI(
     description=API_DESC,
     version=API_VERSION
 )
+
+Instrumentator().instrument(app).expose(app) 
 
 app.add_middleware(
     CORSMiddleware,
@@ -65,4 +68,6 @@ async def predict_image(file:UploadFile = File(...)):
     except Exception as e:
         logger.exception(e)
         raise PredictionException(str(e))
+
+   
 

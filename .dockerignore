@@ -1,0 +1,16 @@
+venv/
+.git/
+.pytest_cache/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+logs/
+reports/
+notebooks/
+
+*.log
+*.csv
+
+# Ignore dataset if not needed in Docker image
+data/

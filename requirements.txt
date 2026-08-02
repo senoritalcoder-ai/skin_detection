@@ -1,10 +1,11 @@
-fastapi
-uvicorn
-torch
-torchvision
-pillow
-python-multipart
-python-dotenv
-numpy
-pytest
-httpx
+    fastapi
+    uvicorn
+    torch
+    torchvision
+    pillow
+    python-multipart
+    python-dotenv
+    numpy
+    pytest
+    httpx
+    prometheus-fastapi-instrumentator
