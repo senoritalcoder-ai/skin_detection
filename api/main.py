@@ -4,7 +4,7 @@ import io
 from prometheus_fastapi_instrumentator import Instrumentator
 from app.services.prediction_service import predict
 from utils.logger import logger
-from app.config import API_TITLE,API_VERSION,API_DESC
+from app.config import API_TITLE,API_DESC
 from app.exceptions import (
     InvalidImageException,PredictionException,ModelLoadException,
     invalid_image_exception,
@@ -18,7 +18,7 @@ from fastapi.middleware.cors import CORSMiddleware
 app = FastAPI(
     title=API_TITLE,
     description=API_DESC,
-    version=API_VERSION
+    version="1.0.0"
 )
 
 Instrumentator().instrument(app).expose(app) 
