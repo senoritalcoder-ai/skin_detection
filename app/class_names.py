@@ -1,0 +1,9 @@
+CLASS_NAMES = [
+    "Actinic Keratoses",
+    "Basal Cell Carcinoma",
+    "Benign Keratosis-like Lesions",
+    "Dermatofibroma",
+    "Melanocytic Nevi",
+    "Melanoma",
+    "Vascular Lesions"
+]

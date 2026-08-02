@@ -2,8 +2,8 @@ import pandas as pd
 
 from torch.utils.data import DataLoader
 
-from src.dataset import SkinDataset
-from src.transforms import (
+from app.dataset import SkinDataset
+from app.transforms import (
     train_transform,
     valid_transform,
     test_transform

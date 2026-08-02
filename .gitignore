@@ -1,7 +1,51 @@
+#virtual env
 venv/
 .venv/
+env/
+
+#python
 __pycache__/
-*.pyc
+*.py[cod]
+*$py.class
+
+#Jupyter
 .ipynb_checkpoints/
-data/raw/
-data/processed/
+
+#env variables
+.env
+
+#logs
+logs/
+*.log
+
+#model Files
+models/*.pth
+
+#Dataset
+data/raw
+data/processed
+
+#IDE
+.vscode/
+.idea/
+
+#Operating system
+.DS_Store
+Thumbs.db
+
+#Build files
+build/
+dist/
+*.egg-info/
+
+#mypy
+.mypy_cache/
+
+#Ruff
+
+.ruff_cache/
+
+#Temporary Files
+*.tmp
+*.temp
+
