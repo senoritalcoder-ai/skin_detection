@@ -50,6 +50,6 @@ jobs:
                 context: .
                 push: true
                 tags: |
-                  senorita12/skin-detection:latest
+                   senorita12/skin-detection:latest
                    senorita12/skin-detection:${{ github.sha }}          
 
